@@ -1,3 +1,6 @@
+<img width="2406" height="1458" alt="image" src="https://github.com/user-attachments/assets/079aa9c1-99a0-4b3b-b969-5c65cd619b33" />
+
+
 # Eldan Archive
 
 **Deutsch** · [English](README.en.md) · [Français](README.fr.md)
