@@ -1,0 +1,5 @@
+_backup*/
+*_alt/
+*.zip
+.DS_Store
+Thumbs.db
